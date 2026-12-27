@@ -60,7 +60,7 @@ syntax match qqMarker "qq" containedin=listItem
 highlight default link qqMarker PreProc
 syntax case match
 syntax match  actvKeyword "ACTV" containedin=listItem,mdHeader
-highlight default link actvKeyword Comment
+highlight default link actvKeyword TODO
 syntax match  cnclKeyword "CNCL" containedin=listItem,mdHeader
 highlight default link cnclKeyword LineNr
 syntax match  doneKeyword "DONE" containedin=listItem,mdHeader
